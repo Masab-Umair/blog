@@ -223,6 +223,8 @@ Returns a single blog post based on slug.
 * App Router performance improvements
 * Turbopack enabled development workflow
 
+---
+
 
 # Learning Objectives
 
