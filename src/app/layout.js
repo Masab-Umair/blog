@@ -12,7 +12,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Cortexure Blogs",
+  title: "axiom Blogs",
   description: "A blog platform built with Next.js and Tailwind CSS",
 };
 

@@ -17,7 +17,7 @@ export default function Blog() {
 }
 // Metadata for the page
 export const metadata = { 
-    title: 'Blog - Cortexure Blogs',
+    title: 'Blog - axiom Blogs',
     description: 'Learn more about Masab Blogs and our mission.',
     keywords: ['Blog', 'Masab', 'Blogs', 'Next.js'],
     icons: {

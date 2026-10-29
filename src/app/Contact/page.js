@@ -2,9 +2,9 @@ import React from 'react'
 
 
 export const metadata = { 
-    title: 'Contact - Cortexure Blogs',
-    description: 'Get in touch with Cortexure Blogs.',
-    keywords: ['Contact', 'Cortexure', 'Blogs', 'Next.js'],
+    title: 'Contact - axiom Blogs',
+    description: 'Get in touch with axiom Blogs.',
+    keywords: ['Contact', 'axiom', 'Blogs', 'Next.js'],
     icons: {
       icon: '/favicon.ico'
     }
