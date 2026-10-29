@@ -7,7 +7,6 @@ A modern and lightweight blog platform built with Next.js 15, React 19, and Tail
 ## Overview
 
 Cortexure Blogs is a custom blog application focused on simplicity, performance, and developer-friendly architecture. Instead of relying on a traditional CMS or database, blog posts are managed through structured JSON files, making the project lightweight, portable, and easy to maintain.
-
 The application uses Next.js API routes to dynamically load blog data and render individual blog posts using dynamic routing.
 
 This project is ideal for:
